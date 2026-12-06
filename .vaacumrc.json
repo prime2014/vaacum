@@ -1,0 +1,13 @@
+{
+    "ignoreFiles": [
+        "**/@types/*",
+        "**/@esbuild/*",
+        "**pg",
+        "**tsx",
+        "**eslint-plugin-*",
+        "**/*.json", 
+        "**/*.node", 
+        "**/LICENSE*", 
+        ".bin"
+    ]
+}
